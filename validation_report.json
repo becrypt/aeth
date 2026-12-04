@@ -1,0 +1,26 @@
+{
+  "validated_at_wita": "2026-12-05 00:40:49 WITA (UTC+8)",
+  "source_file": "D:\\autonomous-trader-antigravity\\HQ\\data\\a200\\candles\\BTCUSDT.json",
+  "output_dir": "D:\\autonomous-trader-antigravity\\HQ\\data\\quantconnect_trial\\BTCUSDT_4H_30D",
+  "checks": {
+    "source_read_only": true,
+    "full200_not_interfered": true,
+    "csv_parse_ok": true,
+    "row_count": 180,
+    "chronological": true,
+    "interval_4h_consistent": true,
+    "no_duplicates": true,
+    "no_missing_in_window": true,
+    "ohlc_valid": true,
+    "matches_source_records": true,
+    "all_files_under_32kb": true,
+    "file_sizes_bytes": {
+      "btcusdt_4h_last30d.csv": 12270
+    },
+    "sha256": {
+      "btcusdt_4h_last30d.csv": "0601bcbb5ab1c03240cd1833c9a5f226508b69f51a9e176f3ea6e1cad6ab5ae2"
+    }
+  },
+  "status": "PASS_LOCAL_VALIDATION",
+  "qc_runtime_verified": false
+}

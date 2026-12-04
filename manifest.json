@@ -1,0 +1,78 @@
+{
+  "export_name": "BTCUSDT_4H_30D_QuantConnect_Trial",
+  "created_at_wita": "2026-12-05 00:40:49 WITA (UTC+8)",
+  "purpose": "Compact isolated QuantConnect Free compatibility/upload trial only. NOT Backtest B. NOT strategy optimization.",
+  "source": {
+    "path": "D:\\autonomous-trader-antigravity\\HQ\\data\\a200\\candles\\BTCUSDT.json",
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source_start_ts_ms": 1638403200000,
+    "source_end_ts_ms_exclusive": 1796169600000,
+    "source_first_candle_open_ts_ms": 1638403200000,
+    "source_last_candle_open_ts_ms": 1796155200000,
+    "source_first_candle_close_ts_ms": 1638417599999,
+    "source_last_candle_close_ts_ms": 1796169599999,
+    "source_candle_count": 10956,
+    "source_validation": {
+      "ok": true,
+      "issues": [],
+      "count": 10956,
+      "first_ts": 1638403200000,
+      "last_ts": 1796155200000,
+      "gaps": 0,
+      "dups": 0,
+      "ohlc_bad": 0,
+      "total_raw": 10960
+    }
+  },
+  "export": {
+    "symbol": "BTCUSDT",
+    "timeframe": "4H",
+    "period_description": "Latest 180 4H candles (30.0 days) from existing validated 4H dataset",
+    "first_candle_open_utc": "2026-11-02T00:00:00Z",
+    "last_candle_open_utc": "2026-12-01T20:00:00Z",
+    "first_candle_open_ts_ms": 1793577600000,
+    "last_candle_open_ts_ms": 1796155200000,
+    "first_candle_close_ts_ms": 1793591999999,
+    "last_candle_close_ts_ms": 1796169599999,
+    "row_count": 180,
+    "file_count": 1,
+    "columns": [
+      "timestamp",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "column_units": {
+      "timestamp": "UTC ISO8601 (YYYY-MM-DDTHH:MM:SSZ), candle open time",
+      "open": "USDT (source string precision preserved)",
+      "high": "USDT (source string precision preserved)",
+      "low": "USDT (source string precision preserved)",
+      "close": "USDT (source string precision preserved)",
+      "volume": "Base asset volume (BTC), source string precision preserved"
+    },
+    "timestamp_convention": "open_time_utc_iso8601; candle is closed/finalized historical 4H bar; close_time_ms = open_time_ms + 14400000 - 1",
+    "missing_candles": 0,
+    "duplicate_candles": 0,
+    "ohlc_invalid": 0,
+    "chronological": true,
+    "matches_source_records": true
+  },
+  "files": [
+    {
+      "name": "btcusdt_4h_last30d.csv",
+      "size_bytes": 12270,
+      "sha256": "0601bcbb5ab1c03240cd1833c9a5f226508b69f51a9e176f3ea6e1cad6ab5ae2"
+    }
+  ],
+  "quantconnect_free": {
+    "file_size_limit_bytes": 32768,
+    "workspace_limit_note": "QC docs state Free tier: 1 GB project workspace quota and max file size 32 KB / 25 files per project (cloud-platform/organizations/resources#12-File-Quotas). User request mentioned 500 MB workspace limit; use documented 1 GB / 32 KB-per-file as reference and keep files well below 32 KB.",
+    "all_files_under_32kb": true,
+    "import_method": "Custom streaming data via PythonData reader. Upload CSV to QuantConnect Object Store (or project file) and read with SubscriptionDataSource(key, SubscriptionTransportMedium.OBJECT_STORE, FileFormat.CSV). Reader parses timestamp/open/high/low/close/volume; set Time=start (open), EndTime=start+4h, Value=Close. Example reader provided in README.",
+    "compatibility_status": "FORMAT_PREPARED_NOT_RUNTIME_VERIFIED_IN_QC",
+    "note": "No QuantConnect runtime/upload was executed in this workspace. Format follows QC custom-data streaming docs pattern; actual QC import should be verified by user in QC."
+  }
+}
